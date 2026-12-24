@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T12:28:07+00:00",
+ "at": "2026-12-24T12:39:56+00:00",
  "headlines": [
   {
    "id": "asx200",
@@ -104,7 +104,47 @@
    "value": 825000.0,
    "unit": "$",
    "as_of": "2026-09"
+  },
+  {
+   "id": "value_house",
+   "name": "Sydney house value",
+   "value": 1403117.0,
+   "unit": "$",
+   "as_of": "2026-11-30"
+  },
+  {
+   "id": "value_unit",
+   "name": "Sydney unit value",
+   "value": 850696.0,
+   "unit": "$",
+   "as_of": "2026-11-30"
   }
  ],
- "suburb_quarter": "2026-06"
+ "suburb_quarter": "2026-06",
+ "values": {
+  "as_of": "2026-11-30",
+  "source": "Cotality Home Value Index",
+  "url": "https://discover.cotality.com/hubfs/Article-Reports/COTALITY%20HVI%20DEC%202026%20FINAL.pdf",
+  "house": {
+   "value": 1403117.0,
+   "m": -2.4,
+   "q": -6.0,
+   "y": -13.4
+  },
+  "unit": {
+   "value": 850696.0,
+   "m": -1.1,
+   "q": -3.1,
+   "y": -7.1
+  }
+ },
+ "since": {
+  "month": "2026-05",
+  "house": -11.1,
+  "unit": -5.9
+ },
+ "offline": {
+  "abs": "The Bureau of Statistics has taken its website offline as a security precaution and expects it back at 9 am on 4 January.",
+  "dcj": "The NSW housing department's website is down and has given no return date. It publishes suburb prices and rents."
+ }
 }
