@@ -1,16 +1,16 @@
 {
- "at": "2026-12-23T23:27:52+00:00",
+ "at": "2026-12-24T00:28:29+00:00",
  "headlines": [
   {
    "id": "asx200",
    "label": "ASX 200 share index",
-   "value": "8969",
-   "change": "0.9",
+   "value": "9018",
+   "change": "0.6",
    "change_label": "% on the day",
-   "as_of": "2026-12-23",
-   "note": "Level at the 4:15pm snapshot",
+   "as_of": "2026-12-24",
+   "note": "Level at 10:10am; market still open",
    "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
+   "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
   },
   {
    "id": "all_homes",
