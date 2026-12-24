@@ -1,14 +1,14 @@
 {
- "at": "2026-12-24T01:28:02+00:00",
+ "at": "2026-12-24T07:03:17+00:00",
  "headlines": [
   {
    "id": "asx200",
    "label": "ASX 200 share index",
-   "value": "9018",
-   "change": "0.6",
+   "value": "9027",
+   "change": "0.7",
    "change_label": "% on the day",
    "as_of": "2026-12-24",
-   "note": "Level at 10:10am; market still open",
+   "note": "Christmas Eve close",
    "source": "ABC News",
    "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
   },
@@ -61,5 +61,50 @@
    -0.42,
    -0.41
   ]
- ]
+ ],
+ "figures": [
+  {
+   "id": "FIRMMCRTD",
+   "name": "Cash rate",
+   "value": 4.85,
+   "unit": "%",
+   "as_of": "2026-12-23"
+  },
+  {
+   "id": "FLRHOFVA",
+   "name": "New home loan rate",
+   "value": 6.5,
+   "unit": "%",
+   "as_of": "2026-10-31"
+  },
+  {
+   "id": "FLRHIFVA",
+   "name": "New investor loan rate",
+   "value": 6.6,
+   "unit": "%",
+   "as_of": "2026-10-31"
+  },
+  {
+   "id": "GCPIAGYP",
+   "name": "Inflation",
+   "value": 3.9,
+   "unit": "%",
+   "as_of": "2026-09-30"
+  },
+  {
+   "id": "house",
+   "name": "Middle Sydney house price",
+   "value": 1400000.0,
+   "unit": "$",
+   "as_of": "2026-09"
+  },
+  {
+   "id": "unit",
+   "name": "Middle Sydney unit price",
+   "value": 825000.0,
+   "unit": "$",
+   "as_of": "2026-09"
+  }
+ ],
+ "suburb_quarter": "2026-06"
 }
