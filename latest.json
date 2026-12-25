@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T18:28:07+00:00",
+ "at": "2026-12-25T19:28:03+00:00",
  "headlines": [
   {
    "id": "asx200",
@@ -321,7 +321,7 @@
  },
  "vote": {
   "v": 1,
-  "asof": "2026-12-25",
+  "asof": "2026-12-26",
   "day": "2027-03-13",
   "dates": [
    [
@@ -481,7 +481,7 @@
    [
     "2026-01-17",
     "Resolve",
-    null,
+    1145,
     37,
     27,
     10,
@@ -490,20 +490,20 @@
     60
    ],
    [
-    "2026-02-15",
+    "2026-02-19",
     "Roy Morgan",
-    null,
+    2108,
     25,
     19,
     12.5,
     30,
     13.5,
-    null
+    54
    ],
    [
-    "2026-03-05",
+    "2026-03-04",
     "DemosAU",
-    null,
+    1032,
     34,
     23,
     15,
@@ -512,9 +512,9 @@
     61
    ],
    [
-    "2026-03-20",
+    "2026-03-14",
     "Resolve",
-    null,
+    1100,
     29,
     25,
     10,
@@ -525,7 +525,7 @@
    [
     "2026-05-20",
     "Resolve",
-    null,
+    1000,
     32,
     26,
     10,
@@ -536,7 +536,7 @@
    [
     "2026-06-18",
     "DemosAU",
-    null,
+    1038,
     32,
     20,
     13,
@@ -547,7 +547,7 @@
    [
     "2026-07-12",
     "Resolve",
-    null,
+    1100,
     29,
     23,
     11,
@@ -556,9 +556,20 @@
     55.6
    ],
    [
+    "2026-08-12",
+    "Insightfully",
+    1000,
+    29,
+    18,
+    13,
+    29,
+    null,
+    null
+   ],
+   [
     "2026-08-26",
     "DemosAU",
-    null,
+    1028,
     32,
     25,
     13,
@@ -567,9 +578,9 @@
     57
    ],
    [
-    "2026-09-15",
+    "2026-09-12",
     "Resolve",
-    null,
+    1650,
     29,
     24,
     11,
@@ -578,7 +589,7 @@
     55.2
    ],
    [
-    "2026-10-31",
+    "2026-11-07",
     "Resolve",
     1100,
     30,
@@ -673,7 +684,7 @@
        "2 Dec 2026"
       ],
       [
-       "Builders pay development charges when homes are finished, not when they start.",
+       "If re-elected: builders would pay development charges when homes are finished, not when they start.",
        "6 Nov 2026"
       ],
       [
@@ -683,7 +694,7 @@
      ],
      "Coa": [
       [
-       "Pause the state charge on new housing, about $13,000 for each new block of land in Sydney, until June 2029.",
+       "Pause the state charge on new homes until 30 June 2029. The Coalition puts it at $13,000 a home.",
        "25 Jun 2026"
       ],
       [
@@ -720,7 +731,12 @@
       ]
      ],
      "Coa": null,
-     "Grn": null,
+     "Grn": [
+      [
+       "Replace stamp duty with a land tax that rises with value. From the party\u2019s standing policy, not a 2027 pledge.",
+       "Dec 2022"
+      ]
+     ],
      "ON": null
     }
    ],
@@ -734,8 +750,8 @@
        "Since 2023"
       ],
       [
-       "$5.1 billion for social housing.",
-       "Jul 2026"
+       "In government: a $6.6 billion program to build 8,400 social, affordable and key worker homes and fix up older ones.",
+       "25 Sep 2026"
       ]
      ],
      "Coa": null,
@@ -784,7 +800,7 @@
      ],
      "ON": [
       [
-       "Lower taxes, and no emergency levy on property owners.",
+       "Lower taxes. Its lead candidate has criticised moving the emergency levy to property owners.",
        "Sep 2026"
       ]
      ]
@@ -879,6 +895,26 @@
    [
     "Resolve poll, December 2026",
     "https://www.pollbludger.net/2026/12/15/new-south-wales-polls-resolve-strategic-and-roy-morgan/"
+   ],
+   [
+    "Polls in 2026",
+    "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2027_New_South_Wales_state_election"
+   ],
+   [
+    "Coalition budget reply, 25 Jun 2026",
+    "https://kelliesloane.com.au/news/2026-budget-in-reply-address"
+   ],
+   [
+    "Labor pledge, 6 Nov 2026",
+    "https://www.nsw.gov.au/ministerial-releases/re-elected-minns-labor-government-to-boost-productivity-and-deliver-more-homes-and-jobs"
+   ],
+   [
+    "Homes program, 25 Sep 2026",
+    "https://www.nsw.gov.au/ministerial-releases/building-homes-for-nsw-halfway-report-card-historic-investment-delivering-record-results"
+   ],
+   [
+    "Greens housing policy",
+    "https://greens.org.au/nsw/policies/housing-and-homelessness"
    ],
    [
     "Emergency levy, Feb 2026",
