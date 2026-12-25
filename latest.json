@@ -319,5 +319,2065 @@
   "abs": "The Bureau of Statistics has taken its website offline as a security precaution and expects it back at 9 am on 4 January.",
   "dcj": "The NSW housing department's website is down and has given no return date. It publishes suburb prices and rents."
  },
+ "vote": {
+  "v": 1,
+  "asof": "2026-12-25",
+  "day": "2027-03-13",
+  "dates": [
+   [
+    "2027-01-12",
+    null,
+    "Postal vote applications open",
+    "You need a reason to vote by post, such as being away or unwell."
+   ],
+   [
+    "2027-02-15",
+    480,
+    "Candidates can nominate",
+    "Nominations open at 8 am."
+   ],
+   [
+    "2027-02-19",
+    null,
+    "Parliament ends",
+    "The government moves into caretaker mode."
+   ],
+   [
+    "2027-02-22",
+    1080,
+    "Enrolment closes",
+    "Be on the roll, or fix your address, by 6 pm. This is the expected date."
+   ],
+   [
+    "2027-02-25",
+    600,
+    "Ballot order drawn",
+    "The final list of candidates comes out at 10 am."
+   ],
+   [
+    "2027-03-06",
+    null,
+    "Early voting opens",
+    "For people who can\u2019t get to a polling place on the day."
+   ],
+   [
+    "2027-03-08",
+    1080,
+    "Postal applications close",
+    "Apply by 6 pm."
+   ],
+   [
+    "2027-03-12",
+    1080,
+    "Early voting closes",
+    "Last early votes at 6 pm."
+   ],
+   [
+    "2027-03-13",
+    480,
+    "Election day",
+    "Polling places open from 8 am to 6 pm."
+   ],
+   [
+    "2027-03-25",
+    1080,
+    "Last postal votes accepted",
+    "They must arrive by 6 pm."
+   ],
+   [
+    "2027-04-02",
+    null,
+    "Lower house results declared",
+    "Expected around this date."
+   ],
+   [
+    "2027-04-09",
+    null,
+    "Upper house results declared",
+    "Expected around this date."
+   ]
+  ],
+  "seats23": {
+   "Lab": 45,
+   "Lib": 25,
+   "Nat": 11,
+   "Grn": 3,
+   "Ind": 9
+  },
+  "people": [
+   {
+    "n": "Chris Minns",
+    "p": "Lab",
+    "job": "Premier",
+    "at": "Kogarah",
+    "t": "Labor leader since June 2021 and Premier since March 2023. Was a Hurstville councillor and a political staffer before entering parliament in 2015.",
+    "ok": 52,
+    "no": 40
+   },
+   {
+    "n": "Kellie Sloane",
+    "p": "Lib",
+    "job": "Opposition Leader",
+    "at": "Vaucluse",
+    "t": "Liberal leader since 21 November 2025. Entered parliament in 2023 after a career in television news and running the charity Life Education.",
+    "ok": 39,
+    "no": 36
+   },
+   {
+    "n": "Gurmesh Singh",
+    "p": "Nat",
+    "job": "Nationals leader",
+    "at": "Coffs Harbour",
+    "t": "Leader since 18 November 2025. The Nationals and Liberals work together as the Coalition."
+   },
+   {
+    "n": "Jenny Leong",
+    "p": "Grn",
+    "job": "Greens housing spokesperson",
+    "at": "Newtown",
+    "t": "The NSW Greens have no single leader. Leong speaks for them on housing and has held Newtown since 2015."
+   },
+   {
+    "n": "Mike Newman",
+    "p": "ON",
+    "job": "One Nation lead candidate",
+    "at": "Cessnock",
+    "t": "Named in August 2026. A former trade commissioner standing in Cessnock. Not in parliament now."
+   }
+  ],
+  "pref": {
+   "t": "Newspoll, 7 December 2026",
+   "two": [
+    [
+     "Minns",
+     "Lab",
+     50
+    ],
+    [
+     "Sloane",
+     "Lib",
+     30
+    ]
+   ],
+   "three": [
+    [
+     "Minns",
+     "Lab",
+     52
+    ],
+    [
+     "Sloane",
+     "Lib",
+     29
+    ],
+    [
+     "Newman",
+     "ON",
+     19
+    ]
+   ]
+  },
+  "polls": [
+   [
+    "2026-01-17",
+    "Resolve",
+    null,
+    37,
+    27,
+    10,
+    null,
+    null,
+    60
+   ],
+   [
+    "2026-02-15",
+    "Roy Morgan",
+    null,
+    25,
+    19,
+    12.5,
+    30,
+    13.5,
+    null
+   ],
+   [
+    "2026-03-05",
+    "DemosAU",
+    null,
+    34,
+    23,
+    15,
+    21,
+    7,
+    61
+   ],
+   [
+    "2026-03-20",
+    "Resolve",
+    null,
+    29,
+    25,
+    10,
+    23,
+    13,
+    52.8
+   ],
+   [
+    "2026-05-20",
+    "Resolve",
+    null,
+    32,
+    26,
+    10,
+    22,
+    10,
+    55
+   ],
+   [
+    "2026-06-18",
+    "DemosAU",
+    null,
+    32,
+    20,
+    13,
+    27,
+    8,
+    59.7
+   ],
+   [
+    "2026-07-12",
+    "Resolve",
+    null,
+    29,
+    23,
+    11,
+    25,
+    12,
+    55.6
+   ],
+   [
+    "2026-08-26",
+    "DemosAU",
+    null,
+    32,
+    25,
+    13,
+    23,
+    7,
+    57
+   ],
+   [
+    "2026-09-15",
+    "Resolve",
+    null,
+    29,
+    24,
+    11,
+    25,
+    10,
+    55.2
+   ],
+   [
+    "2026-10-31",
+    "Resolve",
+    1100,
+    30,
+    23,
+    13,
+    26,
+    8,
+    57.4
+   ],
+   [
+    "2026-11-11",
+    "DemosAU",
+    1023,
+    30,
+    24,
+    15,
+    22,
+    9,
+    57
+   ],
+   [
+    "2026-12-05",
+    "Resolve",
+    939,
+    29,
+    25,
+    10,
+    25,
+    11,
+    null
+   ],
+   [
+    "2026-12-07",
+    "Newspoll",
+    1020,
+    33,
+    21,
+    12,
+    27,
+    7,
+    null
+   ],
+   [
+    "2026-12-10",
+    "Roy Morgan",
+    2118,
+    29,
+    22.5,
+    14.5,
+    23,
+    11,
+    52.5
+   ]
+  ],
+  "pairs": {
+   "t": "Roy Morgan, 8 to 10 December 2026",
+   "r": [
+    [
+     "Labor",
+     "Lab",
+     52.5,
+     "Coalition",
+     "Lib",
+     47.5
+    ],
+    [
+     "Labor",
+     "Lab",
+     59,
+     "One Nation",
+     "ON",
+     41
+    ],
+    [
+     "Coalition",
+     "Lib",
+     65,
+     "One Nation",
+     "ON",
+     35
+    ]
+   ]
+  },
+  "policy": [
+   [
+    "Building",
+    "Getting more homes built",
+    {
+     "Lab": [
+      [
+       "Interest-free loans to builders of up to $20,000 a home, if they keep at least 30% of the homes for first home buyers. Part of a $3.6 billion deal with the federal government.",
+       "2 Dec 2026"
+      ],
+      [
+       "Builders pay development charges when homes are finished, not when they start.",
+       "6 Nov 2026"
+      ],
+      [
+       "In government: a state body that fast-tracks big projects, and taller buildings near train stations.",
+       "Since 2023"
+      ]
+     ],
+     "Coa": [
+      [
+       "Pause the state charge on new housing, about $13,000 for each new block of land in Sydney, until June 2029.",
+       "25 Jun 2026"
+      ],
+      [
+       "Close Long Bay jail and use the land for about 12,000 homes.",
+       "25 Jun 2026"
+      ]
+     ],
+     "Grn": [
+      [
+       "Stop selling public homes and public land, and build public housing there instead.",
+       "Oct 2025"
+      ]
+     ],
+     "ON": [
+      [
+       "Less regulation. No detailed plan for housing found.",
+       "Sep 2026"
+      ]
+     ]
+    }
+   ],
+   [
+    "Buying",
+    "Help for buyers and stamp duty",
+    {
+     "Lab": [
+      [
+       "More than 32,000 homes kept for first home buyers. About 3,000 homes in the deal are due by the end of 2029.",
+       "2 Dec 2026"
+      ],
+      [
+       "In government: no stamp duty for first home buyers up to $800,000, and less up to $1 million.",
+       "Since 2023"
+      ]
+     ],
+     "Coa": null,
+     "Grn": null,
+     "ON": null
+    }
+   ],
+   [
+    "Renting",
+    "Rent rises and tenants\u2019 rights",
+    {
+     "Lab": [
+      [
+       "In government: ended evictions without a reason, and limited rent rises to once a year.",
+       "Since 2023"
+      ],
+      [
+       "$5.1 billion for social housing.",
+       "Jul 2026"
+      ]
+     ],
+     "Coa": null,
+     "Grn": [
+      [
+       "Freeze rents for 12 months, dated back to 30 June 2026. After that, rises of no more than 2% a year.",
+       "1 Dec 2026"
+      ],
+      [
+       "Two-year leases as the standard.",
+       "1 Dec 2026"
+      ]
+     ],
+     "ON": null
+    }
+   ],
+   [
+    "Taxes",
+    "Land, property and other state taxes",
+    {
+     "Lab": [
+      [
+       "Replace the emergency services levy on insurance with one shared by all property owners. Options were released in 2026 and no final design is set.",
+       "Feb 2026"
+      ]
+     ],
+     "Coa": [
+      [
+       "No new state taxes and no increases to existing ones in a first term of government.",
+       "12 Dec 2026"
+      ],
+      [
+       "Has not backed the property levy, and says some insured owners could pay more.",
+       "2026"
+      ],
+      [
+       "Payroll tax cuts and a $100 car registration rebate.",
+       "25 Jun 2026"
+      ]
+     ],
+     "Grn": [
+      [
+       "End tax breaks for landlords. Many of these are federal.",
+       "Oct 2025"
+      ]
+     ],
+     "ON": [
+      [
+       "Lower taxes, and no emergency levy on property owners.",
+       "Sep 2026"
+      ]
+     ]
+    }
+   ]
+  ],
+  "federal": {
+   "by": "2028-05-20",
+   "house": [
+    [
+     "Labor",
+     "Lab",
+     94
+    ],
+    [
+     "Coalition",
+     "Lib",
+     41
+    ],
+    [
+     "One Nation",
+     "ON",
+     2
+    ],
+    [
+     "Greens",
+     "Grn",
+     1
+    ],
+    [
+     "Everyone else",
+     "Ind",
+     12
+    ]
+   ],
+   "leaders": [
+    [
+     "Anthony Albanese",
+     "Labor, Prime Minister"
+    ],
+    [
+     "Angus Taylor",
+     "Liberal, Opposition Leader"
+    ],
+    [
+     "Matt Canavan",
+     "Nationals"
+    ],
+    [
+     "Pauline Hanson",
+     "One Nation"
+    ],
+    [
+     "David Shoebridge",
+     "Greens"
+    ]
+   ]
+  },
+  "links": {
+   "roll": "https://roll.elections.nsw.gov.au",
+   "ec": "https://elections.nsw.gov.au/elections/state-elections/2027-nsw-state-election"
+  },
+  "src": [
+   [
+    "NSW Electoral Commission, dates and voting rules",
+    "https://elections.nsw.gov.au/elections/state-elections/2027-nsw-state-election"
+   ],
+   [
+    "Seats, results and candidates",
+    "https://en.wikipedia.org/wiki/2027_New_South_Wales_state_election"
+   ],
+   [
+    "2023 seat results",
+    "https://en.wikipedia.org/wiki/Results_of_the_2023_New_South_Wales_state_election_(Legislative_Assembly)"
+   ],
+   [
+    "Members of parliament",
+    "https://en.wikipedia.org/wiki/Members_of_the_New_South_Wales_Legislative_Assembly,_2023%E2%80%932027"
+   ],
+   [
+    "Housing deal, 2 Dec 2026",
+    "https://www.theurbandeveloper.com/articles/nsw-first-home-buyers-western-sydney-infrastructure"
+   ],
+   [
+    "Greens rent policy, 1 Dec 2026",
+    "https://greens.org.au/nsw/cap-rents-now-2027"
+   ],
+   [
+    "Coalition tax pledge, 12 Dec 2026",
+    "https://www.netimes.com.au/2026/12/12/no-new-taxes-coalition-makes-its-big-election-promise/"
+   ],
+   [
+    "Resolve poll, December 2026",
+    "https://www.pollbludger.net/2026/12/15/new-south-wales-polls-resolve-strategic-and-roy-morgan/"
+   ],
+   [
+    "Emergency levy, Feb 2026",
+    "https://www.nsw.gov.au/ministerial-releases/next-steps-for-emergency-services-levy-reform"
+   ]
+  ],
+  "seats": {
+   "Albury": {
+    "n": "Justin Clancy",
+    "p": "Lib",
+    "m": 66.3,
+    "v": "Lab",
+    "c": [
+     [
+      "Lucas Ellis",
+      "SAP"
+     ],
+     [
+      "Rebecca Scriven",
+      "FFP"
+     ]
+    ]
+   },
+   "Auburn": {
+    "n": "Lynda Voltz",
+    "p": "Lab",
+    "m": 74.0,
+    "v": "Lib",
+    "c": [
+     [
+      "Hunter Thomson",
+      "Grn"
+     ],
+     [
+      "Jasmine Al-Rawi",
+      "Soc"
+     ],
+     [
+      "Mike Luo",
+      "LBT"
+     ]
+    ]
+   },
+   "Badgerys Creek": {
+    "n": "Tanya Davies",
+    "p": "Lib",
+    "m": 60.5,
+    "v": "Lab",
+    "out": 1,
+    "c": [
+     [
+      "Garion Thain",
+      "Lab"
+     ]
+    ]
+   },
+   "Ballina": {
+    "n": "Tamara Smith",
+    "p": "Grn",
+    "m": 57.7,
+    "v": "Nat",
+    "out": 1,
+    "c": [
+     [
+      "Janet Swain",
+      "Lab"
+     ],
+     [
+      "Michelle Bailey",
+      "Nat"
+     ],
+     [
+      "Mandy Nolan",
+      "Grn"
+     ],
+     [
+      "Gushiv D'Arcy",
+      "FFP"
+     ]
+    ]
+   },
+   "Balmain": {
+    "n": "Kobi Shetty",
+    "p": "Grn",
+    "m": 51.8,
+    "v": "Lab",
+    "c": [
+     [
+      "Philippa Scott",
+      "Lab"
+     ],
+     [
+      "Kobi Shetty",
+      "Grn"
+     ],
+     [
+      "Isaac Nellist",
+      "SAll"
+     ],
+     [
+      "Bianca Shipton",
+      "AJP"
+     ]
+    ]
+   },
+   "Bankstown": {
+    "n": "Jihad Dib",
+    "p": "Lab",
+    "m": 70.3,
+    "v": "Lib"
+   },
+   "Barwon": {
+    "n": "Roy Butler",
+    "p": "Ind",
+    "m": 66.0,
+    "v": "Nat",
+    "c": [
+     [
+      "Lucie Wightman",
+      "Nat"
+     ],
+     [
+      "Sally Edwards",
+      "LBT"
+     ]
+    ]
+   },
+   "Bathurst": {
+    "n": "Paul Toole",
+    "p": "Nat",
+    "m": 73.6,
+    "v": "Lab",
+    "c": [
+     [
+      "Ian North",
+      "ON"
+     ],
+     [
+      "Danial Beech",
+      "SFF"
+     ],
+     [
+      "Anthony Craig",
+      "FFP"
+     ],
+     [
+      "Gareth Houghton",
+      "LBT"
+     ]
+    ]
+   },
+   "Bega": {
+    "n": "Michael Holland",
+    "p": "Lab",
+    "m": 60.4,
+    "v": "Lib"
+   },
+   "Blacktown": {
+    "n": "Stephen Bali",
+    "p": "Lab",
+    "m": 69.1,
+    "v": "Lib",
+    "c": [
+     [
+      "Dalys Jacobsen",
+      "Grn"
+     ],
+     [
+      "Rishi Kapoor",
+      "Ind"
+     ]
+    ]
+   },
+   "Blue Mountains": {
+    "n": "Trish Doyle",
+    "p": "Lab",
+    "m": 71.9,
+    "v": "Lib",
+    "c": [
+     [
+      "Sophie Bruce",
+      "Lib"
+     ],
+     [
+      "Luciana Carusi",
+      "Grn"
+     ],
+     [
+      "Charlie Burrell",
+      "AJP"
+     ]
+    ]
+   },
+   "Cabramatta": {
+    "n": "Tri Vo",
+    "p": "Lab",
+    "m": 61.8,
+    "v": "Lib",
+    "c": [
+     [
+      "Victor Tey",
+      "LBT"
+     ]
+    ]
+   },
+   "Camden": {
+    "n": "Sally Quinnell",
+    "p": "Lab",
+    "m": 53.0,
+    "v": "Lib",
+    "c": [
+     [
+      "Mick Willing",
+      "Lib"
+     ],
+     [
+      "Garry Dollin",
+      "ON"
+     ],
+     [
+      "Jeremy Antcliffe",
+      "FFP"
+     ]
+    ]
+   },
+   "Campbelltown": {
+    "n": "Greg Warren",
+    "p": "Lab",
+    "m": 73.3,
+    "v": "Lib",
+    "c": [
+     [
+      "Jayden Rivera",
+      "Grn"
+     ],
+     [
+      "Lisa Kiss",
+      "Oth"
+     ]
+    ]
+   },
+   "Canterbury": {
+    "n": "Sophie Cotsis",
+    "p": "Lab",
+    "m": 75.8,
+    "v": "Lib",
+    "c": [
+     [
+      "Conroy Blood",
+      "Grn"
+     ],
+     [
+      "Francesco Corda",
+      "AJP"
+     ],
+     [
+      "Dylan Foster",
+      "SAP"
+     ],
+     [
+      "Vanessa Hadchiti",
+      "LBT"
+     ]
+    ]
+   },
+   "Castle Hill": {
+    "n": "Mark Hodges",
+    "p": "Lib",
+    "m": 60.9,
+    "v": "Lab",
+    "out": 1,
+    "c": [
+     [
+      "Peter Gangemi",
+      "Lib"
+     ],
+     [
+      "Aidan Tobin",
+      "Grn"
+     ]
+    ]
+   },
+   "Cessnock": {
+    "n": "Clayton Barr",
+    "p": "Lab",
+    "m": 73.4,
+    "v": "ON",
+    "c": [
+     [
+      "Mike Newman",
+      "ON"
+     ],
+     [
+      "Ethan Floyd",
+      "Grn"
+     ],
+     [
+      "Victoria Davies",
+      "AJP"
+     ],
+     [
+      "James Szczepanski",
+      "LBT"
+     ]
+    ]
+   },
+   "Charlestown": {
+    "n": "Jodie Harrison",
+    "p": "Lab",
+    "m": 71.1,
+    "v": "Lib",
+    "c": [
+     [
+      "Kim Farnham",
+      "FFP"
+     ]
+    ]
+   },
+   "Clarence": {
+    "n": "Richie Williamson",
+    "p": "Nat",
+    "m": 64.3,
+    "v": "Lab"
+   },
+   "Coffs Harbour": {
+    "n": "Gurmesh Singh",
+    "p": "Nat",
+    "m": 63.2,
+    "v": "Lab",
+    "c": [
+     [
+      "Sean David Van Der Heide",
+      "Lab"
+     ],
+     [
+      "Peter Ham",
+      "FFP"
+     ]
+    ]
+   },
+   "Coogee": {
+    "n": "Marjorie O'Neill",
+    "p": "Lab",
+    "m": 62.3,
+    "v": "Lib",
+    "c": [
+     [
+      "Carolyn Martin",
+      "Lib"
+     ],
+     [
+      "Angela Dunnett",
+      "SAP"
+     ]
+    ]
+   },
+   "Cootamundra": {
+    "n": "Steph Cooke",
+    "p": "Nat",
+    "m": 82.1,
+    "v": "Lab"
+   },
+   "Cronulla": {
+    "n": "Mark Speakman",
+    "p": "Lib",
+    "m": 63.8,
+    "v": "Lab",
+    "out": 1
+   },
+   "Davidson": {
+    "n": "Matt Cross",
+    "p": "Lib",
+    "m": 63.9,
+    "v": "Lab"
+   },
+   "Drummoyne": {
+    "n": "Stephanie Di Pasqua",
+    "p": "Lib",
+    "m": 51.3,
+    "v": "Lab",
+    "c": [
+     [
+      "Julia Little",
+      "Lab"
+     ]
+    ]
+   },
+   "Dubbo": {
+    "n": "Dugald Saunders",
+    "p": "Nat",
+    "m": 68.6,
+    "v": "Lab",
+    "c": [
+     [
+      "Peter Rothwell",
+      "ON"
+     ]
+    ]
+   },
+   "East Hills": {
+    "n": "Kylie Wilkinson",
+    "p": "Lab",
+    "m": 51.7,
+    "v": "Lib",
+    "c": [
+     [
+      "Wendy Lindsay",
+      "Lib"
+     ],
+     [
+      "Gemma Macaulay",
+      "FFP"
+     ]
+    ]
+   },
+   "Epping": {
+    "n": "Monica Tudehope",
+    "p": "Lib",
+    "by": 1,
+    "c": [
+     [
+      "Tanya Raffoul",
+      "Lab"
+     ],
+     [
+      "Rob Cribb",
+      "LBT"
+     ],
+     [
+      "Carmen Terceiro",
+      "AJP"
+     ]
+    ]
+   },
+   "Fairfield": {
+    "n": "David Saliba",
+    "p": "Lab",
+    "m": 70.9,
+    "v": "Lib",
+    "c": [
+     [
+      "Dennis Suro",
+      "Lib"
+     ]
+    ]
+   },
+   "Gosford": {
+    "n": "Liesl Tesch",
+    "p": "Lab",
+    "m": 65.4,
+    "v": "Lib",
+    "c": [
+     [
+      "Dee Bocking",
+      "Lib"
+     ],
+     [
+      "Rhiannon Schembri",
+      "Grn"
+     ],
+     [
+      "Emily McCallum",
+      "AJP"
+     ],
+     [
+      "Damian Phaserian-Dusk",
+      "Ind"
+     ]
+    ]
+   },
+   "Goulburn": {
+    "n": "Wendy Tuckerman",
+    "p": "Lib",
+    "m": 51.3,
+    "v": "Lab",
+    "c": [
+     [
+      "Sally Easlea",
+      "Grn"
+     ],
+     [
+      "Benjamin Gifford",
+      "Ind"
+     ],
+     [
+      "Gregory Harris",
+      "LBT"
+     ]
+    ]
+   },
+   "Granville": {
+    "n": "Julia Finn",
+    "p": "Lab",
+    "m": 71.5,
+    "v": "Lib",
+    "c": [
+     [
+      "Steve Christou",
+      "LBT"
+     ],
+     [
+      "Alma Torlakovic",
+      "Soc"
+     ],
+     [
+      "Sal El-Kheir",
+      "Ind"
+     ]
+    ]
+   },
+   "Hawkesbury": {
+    "n": "Robyn Preston",
+    "p": "Lib",
+    "m": 59.8,
+    "v": "Lab",
+    "c": [
+     [
+      "Adam Hall",
+      "Lab"
+     ]
+    ]
+   },
+   "Heathcote": {
+    "n": "Maryanne Stuart",
+    "p": "Lab",
+    "m": 59.9,
+    "v": "Lib",
+    "c": [
+     [
+      "Nick McLaren",
+      "Grn"
+     ]
+    ]
+   },
+   "Heffron": {
+    "n": "Ron Hoenig",
+    "p": "Lab",
+    "m": 73.3,
+    "v": "Lib",
+    "c": [
+     [
+      "Rachel Evans",
+      "SAll"
+     ]
+    ]
+   },
+   "Holsworthy": {
+    "n": "Tina Ayyad",
+    "p": "Lib",
+    "m": 50.4,
+    "v": "Lab",
+    "c": [
+     [
+      "Zeli Munjiza",
+      "Lab"
+     ],
+     [
+      "Peter Ristevski",
+      "FFP"
+     ],
+     [
+      "Ellie Robertson",
+      "AJP"
+     ]
+    ]
+   },
+   "Hornsby": {
+    "n": "James Wallace",
+    "p": "Lib",
+    "by": 1,
+    "c": [
+     [
+      "Nathan Tilbury",
+      "Ind"
+     ]
+    ]
+   },
+   "Keira": {
+    "n": "Ryan Park",
+    "p": "Lab",
+    "m": 74.2,
+    "v": "Lib",
+    "c": [
+     [
+      "Kit Docker",
+      "Grn"
+     ],
+     [
+      "Kylie Flament",
+      "Ind"
+     ]
+    ]
+   },
+   "Kellyville": {
+    "n": "Ray Williams",
+    "p": "Lib",
+    "m": 61.0,
+    "v": "Lab",
+    "out": 1,
+    "c": [
+     [
+      "Ben Speechly",
+      "Grn"
+     ]
+    ]
+   },
+   "Kiama": {
+    "n": "Katelin McInerney",
+    "p": "Lab",
+    "by": 1,
+    "c": [
+     [
+      "Serena Copley",
+      "Lib"
+     ]
+    ]
+   },
+   "Kogarah": {
+    "n": "Chris Minns",
+    "p": "Lab",
+    "m": 68.3,
+    "v": "Lib",
+    "c": [
+     [
+      "Yomna Touni",
+      "Grn"
+     ],
+     [
+      "Wasim El-Haj",
+      "Ind"
+     ]
+    ]
+   },
+   "Lake Macquarie": {
+    "n": "Greg Piper",
+    "p": "Ind",
+    "m": 74.1,
+    "v": "Lab"
+   },
+   "Lane Cove": {
+    "n": "Anthony Roberts",
+    "p": "Lib",
+    "m": 55.5,
+    "v": "Lab",
+    "c": [
+     [
+      "Jade Tyrrell",
+      "Lab"
+     ],
+     [
+      "Graham Cribb",
+      "LBT"
+     ],
+     [
+      "Sarah Gillis",
+      "AJP"
+     ],
+     [
+      "Kara-Lee Richards",
+      "FFP"
+     ]
+    ]
+   },
+   "Leppington": {
+    "n": "Nathan Hagarty",
+    "p": "Lab",
+    "m": 58.9,
+    "v": "Lib",
+    "c": [
+     [
+      "Sonia Qutami",
+      "LBT"
+     ],
+     [
+      "Danica Sajn",
+      "SAP"
+     ]
+    ]
+   },
+   "Lismore": {
+    "n": "Janelle Saffin",
+    "p": "Lab",
+    "m": 65.0,
+    "v": "Nat",
+    "c": [
+     [
+      "Janelle Saffin",
+      "Lab"
+     ],
+     [
+      "Luke Robinson",
+      "Grn"
+     ],
+     [
+      "Brenton Williams",
+      "LBT"
+     ]
+    ]
+   },
+   "Liverpool": {
+    "n": "Charishma Kaliyanda",
+    "p": "Lab",
+    "m": 58.3,
+    "v": "Lib",
+    "c": [
+     [
+      "Avery Howard",
+      "Grn"
+     ],
+     [
+      "Adam Osman",
+      "LBT"
+     ]
+    ]
+   },
+   "Londonderry": {
+    "n": "Prue Car",
+    "p": "Lab",
+    "m": 63.7,
+    "v": "Lib",
+    "c": [
+     [
+      "Dannielle Green",
+      "AJP"
+     ],
+     [
+      "Gerals McCool",
+      "Ind"
+     ]
+    ]
+   },
+   "Macquarie Fields": {
+    "n": "Anoulack Chanthivong",
+    "p": "Lab",
+    "m": 69.9,
+    "v": "Lib",
+    "c": [
+     [
+      "Muhamad Khalil",
+      "Ind"
+     ],
+     [
+      "Michael Romeo",
+      "LBT"
+     ]
+    ]
+   },
+   "Maitland": {
+    "n": "Jenny Aitchison",
+    "p": "Lab",
+    "m": 68.6,
+    "v": "Lib",
+    "c": [
+     [
+      "Michael Cooper",
+      "Lib"
+     ],
+     [
+      "Paul Johns",
+      "Grn"
+     ]
+    ]
+   },
+   "Manly": {
+    "n": "James Griffin",
+    "p": "Lib",
+    "m": 54.8,
+    "v": "Ind",
+    "out": 1,
+    "c": [
+     [
+      "Adelaide Cuneo",
+      "Lib"
+     ],
+     [
+      "Kristyn Glanville",
+      "Grn"
+     ],
+     [
+      "Bailey Mason",
+      "AJP"
+     ],
+     [
+      "Elouise Massa",
+      "Ind"
+     ],
+     [
+      "Nathan Thomson",
+      "LBT"
+     ]
+    ]
+   },
+   "Maroubra": {
+    "n": "Michael Daley",
+    "p": "Lab",
+    "m": 68.7,
+    "v": "Lib",
+    "c": [
+     [
+      "Kate Beaumont",
+      "Lib"
+     ]
+    ]
+   },
+   "Miranda": {
+    "n": "Eleni Petinos",
+    "p": "Lib",
+    "m": 52.3,
+    "v": "Lab",
+    "c": [
+     [
+      "Simon Earle",
+      "Lab"
+     ],
+     [
+      "Sarah Coulon",
+      "Dem"
+     ]
+    ]
+   },
+   "Monaro": {
+    "n": "Steve Whan",
+    "p": "Lab",
+    "m": 52.3,
+    "v": "Nat",
+    "c": [
+     [
+      "Mareeta Grundy",
+      "Nat"
+     ],
+     [
+      "Luke Downes",
+      "Ind"
+     ],
+     [
+      "James Holgate",
+      "SAP"
+     ]
+    ]
+   },
+   "Mount Druitt": {
+    "n": "Edmond Atalla",
+    "p": "Lab",
+    "m": 72.4,
+    "v": "Lib",
+    "c": [
+     [
+      "Philip Finau",
+      "FFP"
+     ]
+    ]
+   },
+   "Murray": {
+    "n": "Helen Dalton",
+    "p": "Ind",
+    "m": 66.0,
+    "v": "Nat"
+   },
+   "Myall Lakes": {
+    "n": "Tanya Thompson",
+    "p": "Nat",
+    "m": 65.8,
+    "v": "Lab"
+   },
+   "Newcastle": {
+    "n": "Tim Crakanthorp",
+    "p": "Lab",
+    "m": 72.6,
+    "v": "Lib",
+    "c": [
+     [
+      "Lucinda Miller",
+      "Grn"
+     ],
+     [
+      "Nick Milligan",
+      "AJP"
+     ],
+     [
+      "Steve O'Brien",
+      "SAll"
+     ]
+    ]
+   },
+   "Newtown": {
+    "n": "Jenny Leong",
+    "p": "Grn",
+    "m": 62.1,
+    "v": "Lab",
+    "c": [
+     [
+      "Jenny Leong",
+      "Grn"
+     ],
+     [
+      "Shovan Bhattarai",
+      "Soc"
+     ],
+     [
+      "Jessica Bouyamourn",
+      "AJP"
+     ],
+     [
+      "Tan Hibbert",
+      "LBT"
+     ]
+    ]
+   },
+   "North Shore": {
+    "n": "Felicity Wilson",
+    "p": "Lib",
+    "m": 55.7,
+    "v": "Ind",
+    "c": [
+     [
+      "Gavin Wright",
+      "ON"
+     ],
+     [
+      "Michael Randall",
+      "Ind"
+     ]
+    ]
+   },
+   "Northern Tablelands": {
+    "n": "Brendan Moylan",
+    "p": "Nat",
+    "by": 1
+   },
+   "Oatley": {
+    "n": "Mark Coure",
+    "p": "Lib",
+    "m": 50.8,
+    "v": "Lab",
+    "out": 1,
+    "c": [
+     [
+      "Elaina Anzellotti",
+      "Lab"
+     ],
+     [
+      "Irfan Hai",
+      "Grn"
+     ],
+     [
+      "Isaac Yakoubi",
+      "FFP"
+     ]
+    ]
+   },
+   "Orange": {
+    "n": "Philip Donato",
+    "p": "Ind",
+    "m": 71.9,
+    "v": "Nat",
+    "c": [
+     [
+      "Philip Donato",
+      "Ind"
+     ]
+    ]
+   },
+   "Oxley": {
+    "n": "Michael Kemp",
+    "p": "Nat",
+    "m": 62.8,
+    "v": "Lab",
+    "c": [
+     [
+      "David Booth",
+      "Ind"
+     ],
+     [
+      "Rebecca Dickinson",
+      "AJP"
+     ],
+     [
+      "Neil Ingleson",
+      "FFP"
+     ]
+    ]
+   },
+   "Parramatta": {
+    "n": "Donna Davis",
+    "p": "Lab",
+    "m": 58.6,
+    "v": "Lib",
+    "c": [
+     [
+      "Sreeni Pillamarri",
+      "Lib"
+     ],
+     [
+      "Liz Tilly",
+      "Grn"
+     ],
+     [
+      "Andrew McLachlan",
+      "FFP"
+     ]
+    ]
+   },
+   "Penrith": {
+    "n": "Karen McKeown",
+    "p": "Lab",
+    "m": 51.6,
+    "v": "Lib",
+    "c": [
+     [
+      "Chris Buckley",
+      "ON"
+     ],
+     [
+      "Antony Emmanuel",
+      "FFP"
+     ],
+     [
+      "Vanessa Pollak",
+      "LBT"
+     ],
+     [
+      "Lisa Perry Wildman",
+      "Ind"
+     ]
+    ]
+   },
+   "Pittwater": {
+    "n": "Jacqui Scruby",
+    "p": "Ind",
+    "by": 1,
+    "c": [
+     [
+      "Michael Gencher",
+      "Lib"
+     ],
+     [
+      "Joshua Beer",
+      "LBT"
+     ],
+     [
+      "Jacqui Scruby",
+      "Ind"
+     ]
+    ]
+   },
+   "Port Macquarie": {
+    "n": "Robert Dwyer",
+    "p": "Lib",
+    "by": 1
+   },
+   "Port Stephens": {
+    "n": "Kate Washington",
+    "p": "Lab",
+    "m": 69.0,
+    "v": "Lib",
+    "c": [
+     [
+      "David Calder",
+      "LBT"
+     ]
+    ]
+   },
+   "Prospect": {
+    "n": "Hugh McDermott",
+    "p": "Lab",
+    "m": 58.7,
+    "v": "Lib",
+    "out": 1,
+    "c": [
+     [
+      "Liz Scully",
+      "Lab"
+     ],
+     [
+      "Kalvin Biag",
+      "Lib"
+     ],
+     [
+      "Sujan Selven",
+      "Grn"
+     ],
+     [
+      "Pieter Swan",
+      "FFP"
+     ]
+    ]
+   },
+   "Riverstone": {
+    "n": "Warren Kirby",
+    "p": "Lab",
+    "m": 53.7,
+    "v": "Lib",
+    "c": [
+     [
+      "Mohit Kumar",
+      "Lib"
+     ],
+     [
+      "Phillip Lipson",
+      "Ind"
+     ]
+    ]
+   },
+   "Rockdale": {
+    "n": "Steve Kamper",
+    "p": "Lab",
+    "m": 65.4,
+    "v": "Lib",
+    "c": [
+     [
+      "Dushy de Silva",
+      "Grn"
+     ]
+    ]
+   },
+   "Ryde": {
+    "n": "Jordan Lane",
+    "p": "Lib",
+    "m": 50.1,
+    "v": "Lab",
+    "out": 1,
+    "c": [
+     [
+      "Lyndal Howison",
+      "Lab"
+     ],
+     [
+      "Andrew Amos",
+      "FFP"
+     ],
+     [
+      "Meray Hajjar",
+      "LBT"
+     ]
+    ]
+   },
+   "Shellharbour": {
+    "n": "Anna Watson",
+    "p": "Lab",
+    "m": 67.1,
+    "v": "Ind"
+   },
+   "South Coast": {
+    "n": "Liza Butler",
+    "p": "Lab",
+    "m": 53.8,
+    "v": "Lib",
+    "c": [
+     [
+      "Paul Ell",
+      "Lib"
+     ]
+    ]
+   },
+   "Strathfield": {
+    "n": "Jason Li",
+    "p": "Lab",
+    "m": 63.0,
+    "v": "Lib"
+   },
+   "Summer Hill": {
+    "n": "Jo Haylen",
+    "p": "Lab",
+    "m": 66.3,
+    "v": "Grn",
+    "c": [
+     [
+      "Izabella Antoniou",
+      "Grn"
+     ],
+     [
+      "Joel Astrophel",
+      "AJP"
+     ],
+     [
+      "Emma Norton",
+      "Soc"
+     ],
+     [
+      "Dave Smith",
+      "LBT"
+     ]
+    ]
+   },
+   "Swansea": {
+    "n": "Yasmin Catley",
+    "p": "Lab",
+    "m": 65.4,
+    "v": "Lib",
+    "c": [
+     [
+      "Matthew Reeves",
+      "FFP"
+     ]
+    ]
+   },
+   "Sydney": {
+    "n": "Alex Greenwich",
+    "p": "Ind",
+    "m": 65.6,
+    "v": "Lab",
+    "c": [
+     [
+      "Nick Ward",
+      "Grn"
+     ],
+     [
+      "Alex Greenwich",
+      "Ind"
+     ],
+     [
+      "Saman Iravani",
+      "Ind"
+     ],
+     [
+      "Christopher Thomas",
+      "SAP"
+     ]
+    ]
+   },
+   "Tamworth": {
+    "n": "Kevin Anderson",
+    "p": "Nat",
+    "m": 65.8,
+    "v": "Ind",
+    "c": [
+     [
+      "Vanessa Phelps",
+      "Ind"
+     ],
+     [
+      "Krystle Rowley",
+      "Ind"
+     ]
+    ]
+   },
+   "Terrigal": {
+    "n": "Adam Crouch",
+    "p": "Lib",
+    "m": 51.2,
+    "v": "Lab",
+    "c": [
+     [
+      "Sam Boughton",
+      "Lab"
+     ],
+     [
+      "Rose Noble",
+      "Grn"
+     ],
+     [
+      "Simone Cooper",
+      "AJP"
+     ]
+    ]
+   },
+   "The Entrance": {
+    "n": "David Mehan",
+    "p": "Lab",
+    "m": 57.8,
+    "v": "Lib",
+    "c": [
+     [
+      "Michael Hall",
+      "Lib"
+     ],
+     [
+      "Simon Cooper",
+      "Grn"
+     ],
+     [
+      "Carmen Jackson",
+      "Ind"
+     ],
+     [
+      "Matthew Jeffrey",
+      "Ind"
+     ],
+     [
+      "Amy Ryan",
+      "AJP"
+     ]
+    ]
+   },
+   "Tweed": {
+    "n": "Geoff Provest",
+    "p": "Nat",
+    "m": 53.6,
+    "v": "Lab",
+    "c": [
+     [
+      "Sharon Friel",
+      "Grn"
+     ]
+    ]
+   },
+   "Upper Hunter": {
+    "n": "Dave Layzell",
+    "p": "Nat",
+    "m": 53.8,
+    "v": "Lab"
+   },
+   "Vaucluse": {
+    "n": "Kellie Sloane",
+    "p": "Lib",
+    "m": 62.9,
+    "v": "Ind",
+    "c": [
+     [
+      "Sri Affandi",
+      "FFP"
+     ],
+     [
+      "Evan Hughes",
+      "Ind"
+     ],
+     [
+      "Harriet Price",
+      "Ind"
+     ]
+    ]
+   },
+   "Wagga Wagga": {
+    "n": "Joe McGirr",
+    "p": "Ind",
+    "m": 72.4,
+    "v": "Nat"
+   },
+   "Wahroonga": {
+    "n": "Alister Henskens",
+    "p": "Lib",
+    "m": 60.6,
+    "v": "Lab",
+    "out": 1,
+    "c": [
+     [
+      "John Foong",
+      "Lib"
+     ],
+     [
+      "Kristyn Haywood",
+      "Ind"
+     ]
+    ]
+   },
+   "Wakehurst": {
+    "n": "Michael Regan",
+    "p": "Ind",
+    "m": 54.5,
+    "v": "Lib",
+    "c": [
+     [
+      "Philip Longley",
+      "Lib"
+     ],
+     [
+      "Sean Mcleod",
+      "LBT"
+     ],
+     [
+      "Susan Sorensen",
+      "AJP"
+     ]
+    ]
+   },
+   "Wallsend": {
+    "n": "Sonia Hornery",
+    "p": "Lab",
+    "m": 81.8,
+    "v": "Lib",
+    "out": 1,
+    "c": [
+     [
+      "Emily Suvaal",
+      "Lab"
+     ],
+     [
+      "Alex Ford",
+      "Grn"
+     ],
+     [
+      "Kathi Curran",
+      "AJP"
+     ],
+     [
+      "Kate Doherty",
+      "Soc"
+     ],
+     [
+      "Geoffery Robertson",
+      "LBT"
+     ]
+    ]
+   },
+   "Willoughby": {
+    "n": "Tim James",
+    "p": "Lib",
+    "m": 52.6,
+    "v": "Ind",
+    "c": [
+     [
+      "Michael Quinnell",
+      "Lab"
+     ],
+     [
+      "Michael Want",
+      "SAP"
+     ],
+     [
+      "Karin Wentworth-Ping",
+      "AJP"
+     ]
+    ]
+   },
+   "Winston Hills": {
+    "n": "Mark Taylor",
+    "p": "Lib",
+    "m": 51.8,
+    "v": "Lab",
+    "out": 1,
+    "c": [
+     [
+      "Pat Gooley",
+      "Lab"
+     ],
+     [
+      "Georgina Valjak",
+      "Lib"
+     ],
+     [
+      "Palaniappan Subramanian",
+      "Grn"
+     ],
+     [
+      "Anthony Chadszinow",
+      "SAP"
+     ]
+    ]
+   },
+   "Wollondilly": {
+    "n": "Judy Hannan",
+    "p": "Ind",
+    "m": 51.5,
+    "v": "Lib"
+   },
+   "Wollongong": {
+    "n": "Paul Scully",
+    "p": "Lab",
+    "m": 74.3,
+    "v": "Lib",
+    "c": [
+     [
+      "Malika Reese",
+      "Grn"
+     ],
+     [
+      "Alana Bartlett",
+      "FFP"
+     ],
+     [
+      "Ryan Chapman",
+      "Soc"
+     ],
+     [
+      "Tim Lavers",
+      "AJP"
+     ]
+    ]
+   },
+   "Wyong": {
+    "n": "David Harris",
+    "p": "Lab",
+    "m": 69.8,
+    "v": "Lib",
+    "out": 1,
+    "c": [
+     [
+      "Tracey Ellen",
+      "Lab"
+     ],
+     [
+      "Ken Kozak",
+      "Lib"
+     ],
+     [
+      "Jacob Harding-Davis",
+      "FFP"
+     ],
+     [
+      "Xander McMillan",
+      "Ind"
+     ],
+     [
+      "Fardin Pelarek",
+      "AJP"
+     ]
+    ]
+   }
+  }
+ },
  "pc": {"2176":[1500000.0,7.1,null,null],"2046":[3190000.0,-0.6,1210000.0,4.5],"2763":[1350000.0,6.8,900000.0,0.0],"2753":[1040000.0,-1.9,null,null],"2560":[995000.0,8.0,618000.0,10.3],"2015":[2580000.0,13.4,883000.0,-5.1],"2234":[1770000.0,2.9,1203000.0,1.5],"2100":[2498000.0,-0.1,1135000.0,35.1],"2218":[1848000.0,-0.9,840000.0,3.1],"2765":[1256000.0,3.4,875000.0,-2.8],"2038":[2528000.0,5.3,920000.0,10.8],"2156":[2800000.0,0.9,null,null],"2205":[1563000.0,-18.0,800000.0,1.3],"2064":[null,null,1038000.0,-5.7],"2193":[2050000.0,-2.4,743000.0,-1.0],"2168":[1095000.0,4.5,null,null],"2131":[2250000.0,-5.1,900000.0,4.7],"2077":[1740000.0,-8.4,750000.0,4.2],"2144":[1595000.0,9.2,598000.0,-1.9],"2179":[1143000.0,31.3,null,null],"2107":[2713000.0,2.8,1420000.0,19.3],"2251":[1340000.0,2.5,939000.0,10.4],"2093":[3648000.0,-4.0,1318000.0,7.5],"2041":[2920000.0,-4.4,1655000.0,6.8],"2216":[1965000.0,5.9,750000.0,6.4],"2019":[null,null,950000.0,8.0],"2200":[1600000.0,-1.4,621000.0,0.3],"2000":[null,null,1160000.0,-9.7],"2565":[1153000.0,7.2,765000.0,25.4],"2207":[1940000.0,7.8,970000.0,34.7],"2574":[1113000.0,0.2,null,null],"2197":[1460000.0,6.0,null,null],"2261":[1150000.0,8.5,700000.0,2.9],"2153":[1843000.0,-6.0,935000.0,-2.6],"2155":[1758000.0,-0.7,660000.0,-2.9],"2119":[2590000.0,-0.4,null,null],"2570":[1250000.0,11.1,718000.0,-7.4],"2023":[null,null,1628000.0,4.4],"2192":[1459000.0,-4.4,597000.0,-0.6],"2085":[2301000.0,-7.6,null,null],"2141":[1898000.0,11.6,789000.0,-0.8],"2081":[1688000.0,1.1,null,null],"2082":[1534000.0,4.9,null,null],"2217":[2310000.0,2.7,807000.0,1.1],"2209":[1708000.0,2.2,null,null],"2770":[930000.0,7.8,484000.0,4.3],"2758":[1250000.0,-7.4,null,null],"2143":[1430000.0,5.9,null,null],"2785":[940000.0,2.2,null,null],"2148":[1170000.0,5.2,590000.0,13.5],"2256":[1200000.0,18.8,858000.0,14.3],"2221":[2231000.0,-18.0,995000.0,14.8],"2774":[1125000.0,-5.9,null,null],"2756":[1155000.0,11.6,880000.0,8.3],"2262":[860000.0,8.5,null,null],"2026":[5255000.0,11.2,1550000.0,-1.6],"2022":[2975000.0,9.4,1185000.0,-18.8],"2226":[1761000.0,9.0,null,null],"2177":[1353000.0,2.8,null,null],"2257":[1375000.0,7.4,990000.0,1.0],"2566":[1060000.0,3.4,null,null],"2137":[3294000.0,-1.7,985000.0,-19.8],"2024":[null,null,1430000.0,-7.7],"2230":[2900000.0,-9.5,1140000.0,3.6],"2767":[1133000.0,7.3,null,null],"2134":[2783000.0,-6.2,830000.0,-13.5],"2136":[null,null,820000.0,19.7],"2571":[1225000.0,16.0,null,null],"2166":[1340000.0,-3.1,550000.0,18.3],"2747":[1110000.0,6.5,763000.0,12.2],"2062":[null,null,1275000.0,-1.9],"2050":[null,null,968000.0,10.9],"2194":[null,null,710000.0,5.2],"2263":[890000.0,6.0,673000.0,21.7],"2229":[2470000.0,4.7,1200000.0,24.7],"2118":[1992000.0,-8.8,672000.0,-6.5],"2171":[1280000.0,0.4,null,null],"2163":[null,null,576000.0,13.4],"2069":[4069000.0,-0.8,1102000.0,-1.6],"2154":[2460000.0,-1.6,1083000.0,7.9],"2068":[4200000.0,11.0,1300000.0,-16.0],"2749":[1180000.0,23.2,null,null],"2170":[1290000.0,2.4,540000.0,1.9],"2557":[1215000.0,3.3,null,null],"2021":[3300000.0,-17.5,1200000.0,55.8],"2259":[970000.0,7.2,670000.0,18.6],"2067":[3325000.0,-12.5,1150000.0,14.4],"2126":[2279000.0,-8.8,null,null],"2162":[1365000.0,-3.0,667000.0,-16.6],"2036":[2660000.0,0.8,965000.0,7.8],"2008":[null,null,900000.0,28.6],"2206":[1833000.0,-10.6,1095000.0,21.7],"2031":[3950000.0,-4.6,1338000.0,2.9],"2761":[1085000.0,3.3,null,null],"2097":[2600000.0,-20.1,1165000.0,-18.0],"2760":[1100000.0,11.7,820000.0,18.0],"2138":[2919000.0,6.3,928000.0,-7.0],"2145":[1459000.0,0.7,597000.0,-1.4],"2034":[5263000.0,17.7,1430000.0,7.1],"2090":[null,null,1555000.0,7.2],"2099":[2440000.0,-11.6,1020000.0,-2.9],"2065":[2775000.0,-17.5,1188000.0,-1.0],"2132":[2600000.0,-1.4,null,null],"2133":[2361000.0,2.2,818000.0,0.9],"2096":[3913000.0,-0.9,1325000.0,1.9],"2567":[1195000.0,-0.2,840000.0,9.8],"2032":[2920000.0,-2.7,998000.0,3.9],"2027":[null,null,2510000.0,3.5],"2010":[2365000.0,-6.5,860000.0,-19.4],"2114":[2320000.0,-3.9,768000.0,9.0],"2112":[2470000.0,-7.7,693000.0,-7.0],"2219":[2108000.0,-15.0,930000.0,2.8],"2028":[null,null,2100000.0,3.1],"2030":[7608000.0,-29.2,1555000.0,-12.4],"2047":[2720000.0,-17.6,1373000.0,10.6],"2203":[2295000.0,-4.0,983000.0,11.7],"2117":[1905000.0,-0.3,925000.0,5.1],"2158":[2565000.0,12.0,null,null],"2558":[1012000.0,4.3,null,null],"2250":[1070000.0,-1.0,698000.0,8.8],"2213":[1600000.0,-2.4,null,null],"2071":[3710000.0,-6.7,1012000.0,-8.2],"2070":[6100000.0,47.7,1100000.0,-24.1],"2113":[2465000.0,-3.0,917000.0,7.8],"2766":[1100000.0,4.3,null,null],"2018":[1980000.0,-11.0,860000.0,-4.4],"2122":[2500000.0,-6.5,955000.0,12.3],"2174":[1360000.0,7.6,770000.0,-4.9],"2101":[2570000.0,26.6,1115000.0,-4.9],"2011":[null,null,945000.0,-16.6],"2750":[1180000.0,12.3,649000.0,10.9],"2233":[1560000.0,4.0,1140000.0,16.3],"2042":[1805000.0,-7.7,787000.0,-17.9],"2121":[2376000.0,-10.3,850000.0,6.2],"2260":[1600000.0,8.3,1083000.0,-1.6],"2115":[1900000.0,1.2,null,null],"2759":[1201000.0,7.6,null,null],"2043":[1825000.0,5.5,1265000.0,20.5],"2165":[1345000.0,9.3,530000.0,19.1],"2094":[null,null,1800000.0,-1.1],"2776":[1175000.0,17.8,null,null],"2037":[2440000.0,-15.1,908000.0,10.7],"2087":[2515000.0,-5.6,null,null],"2086":[2270000.0,-3.8,null,null],"2198":[1530000.0,3.9,null,null],"2111":[3190000.0,2.9,850000.0,1.2],"2773":[1615000.0,17.9,null,null],"2167":[null,null,750000.0,-2.9],"2745":[1330000.0,8.1,824000.0,17.6],"2768":[1500000.0,-7.4,null,null],"2072":[3056000.0,-14.3,1030000.0,8.4],"2142":[1350000.0,8.6,535000.0,1.0],"2232":[1800000.0,4.3,901000.0,6.0],"2190":[1511000.0,0.7,883000.0,8.6],"2161":[1275000.0,-0.4,520000.0,10.5],"2227":[2075000.0,3.7,1055000.0,-5.8],"2045":[2920000.0,-20.0,null,null],"2150":[1775000.0,5.3,655000.0,9.2],"2777":[1054000.0,-4.2,null,null],"2779":[940000.0,6.2,null,null],"2173":[1303000.0,-1.1,null,null],"2140":[null,null,660000.0,1.5],"2110":[4123000.0,-10.4,null,null],"2220":[2111000.0,-2.7,780000.0,1.3],"2224":[2100000.0,0.0,1260000.0,-1.9],"2780":[999000.0,14.8,null,null],"2033":[null,null,1065000.0,2.4],"2147":[1228000.0,0.2,865000.0,37.3],"2208":[1926000.0,6.1,null,null],"2061":[null,null,1650000.0,-2.4],"2089":[null,null,1430000.0,44.4],"2195":[1420000.0,1.4,535000.0,8.1],"2066":[3580000.0,11.0,890000.0,-2.0],"2060":[null,null,1385000.0,5.9],"2040":[2250000.0,-1.5,870000.0,-6.5],"2049":[1970000.0,-9.4,1060000.0,26.9],"2564":[1085000.0,20.6,725000.0,9.4],"2210":[1565000.0,-5.2,785000.0,14.1],"2095":[5200000.0,-2.3,2200000.0,35.4],"2035":[2788000.0,-1.8,1100000.0,-8.4],"2204":[2008000.0,-7.7,950000.0,2.7],"2020":[1934000.0,0.3,870000.0,-4.1],"2160":[1390000.0,-0.8,530000.0,2.9],"2214":[1525000.0,8.9,null,null],"2228":[2163000.0,5.9,833000.0,-5.1],"2103":[2475000.0,-29.3,1823000.0,13.0],"2223":[2115000.0,-8.7,881000.0,-0.1],"2088":[5038000.0,-9.2,1350000.0,0.4],"2079":[1615000.0,-7.2,null,null],"2127":[null,null,775000.0,3.3],"2106":[3023000.0,-2.8,1658000.0,38.5],"2076":[2350000.0,-15.0,1090000.0,-36.1],"2151":[1905000.0,5.2,640000.0,-1.4],"2754":[1368000.0,9.4,null,null],"2074":[2750000.0,-7.2,994000.0,-12.2],"2063":[5467000.0,-1.0,null,null],"2152":[1743000.0,2.2,588000.0,-12.2],"2146":[1396000.0,7.3,591000.0,6.4],"2211":[1674000.0,6.6,null,null],"2120":[1855000.0,-0.1,753000.0,-10.4],"2222":[1792000.0,-17.6,712000.0,14.8],"2196":[1528000.0,0.5,1160000.0,123.1],"2073":[3020000.0,-6.8,856000.0,-38.9],"2009":[null,null,1040000.0,-9.6],"2016":[2105000.0,13.0,890000.0,-32.1],"2212":[1564000.0,-2.2,null,null],"2029":[null,null,1700000.0,-11.7],"2039":[2650000.0,18.8,1400000.0,-9.7],"2762":[1320000.0,2.6,700000.0,1.7],"2092":[3988000.0,4.2,null,null],"2752":[1309000.0,13.8,null,null],"2164":[1340000.0,7.4,null,null],"2075":[3038000.0,-9.3,1110000.0,-3.5],"2044":[1800000.0,4.7,1100000.0,4.3],"2048":[2680000.0,11.7,null,null],"2135":[4208000.0,-2.8,754000.0,0.5],"2130":[null,null,1200000.0,50.0],"2573":[934000.0,-4.3,null,null],"2769":[1515000.0,-7.9,null,null],"2572":[1300000.0,32.0,null,null],"2007":[null,null,765000.0,-4.4],"2017":[null,null,924000.0,-0.1],"2782":[1200000.0,20.6,null,null],"2125":[2520000.0,-7.0,null,null],"2025":[null,null,1708000.0,24.2],"2199":[1425000.0,6.0,610000.0,4.1]}
 }
